@@ -43,4 +43,4 @@ fi
 git commit -q -m "Deploy digest viewer + data $(date -u +%Y-%m-%dT%H:%MZ)"
 git branch -M gh-pages
 git push -f origin gh-pages
-echo "Done: https://yjmm10.github.io/tech-digest/"
+echo "Done: https://lucas4ai.github.io/tech-digest/"
