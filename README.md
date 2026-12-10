@@ -2,7 +2,7 @@
 
 多源技术情报抓取 + AI 汇总，并发布为 GitHub Pages 周报站与 RSS 订阅源。
 
-**线上站点**：<https://yjmm10.github.io/tech-digest/> · **RSS**：<https://yjmm10.github.io/tech-digest/feed.xml>
+**线上站点**：<https://lucas4ai.github.io/tech-digest/> · **RSS**：<https://lucas4ai.github.io/tech-digest/feed.xml>
 
 ## 产品预览
 
@@ -56,8 +56,8 @@
 
 - `master`：`python -m digest_export.migrate` 生成归档，前端从 `data/runs/*.json` 构建 `public/viewer-data.json` 与 `public/feed.xml`。
 - `gh-pages`：站点静态文件 + 历史周报 JSON 归档，由 CI 自动发布（历史数据从此分支恢复）。
-- 线上地址：<https://yjmm10.github.io/tech-digest/>
-- RSS 订阅：<https://yjmm10.github.io/tech-digest/feed.xml>
+- 线上地址：<https://lucas4ai.github.io/tech-digest/>
+- RSS 订阅：<https://lucas4ai.github.io/tech-digest/feed.xml>
 
 ## 配置与密钥
 
