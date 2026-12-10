@@ -55,7 +55,7 @@ export default {
     headers.set(
       "User-Agent",
       (env && env.PROXY_USER_AGENT) ||
-        "tech-digest/1.0 (+https://github.com/yjmm10/tech-digest; mailto:lucas4ai@outlook.com)"
+        "tech-digest/1.0 (+https://github.com/lucas4ai/tech-digest; mailto:lucas4ai@outlook.com)"
     );
     headers.set("Accept", "application/atom+xml,application/xml;q=0.9,*/*;q=0.8");
 
