@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import "./LandingPage.css";
 
-const REPO_URL = "https://github.com/yjmm10/tech-digest";
-const SITE_URL = "https://yjmm10.github.io/tech-digest/";
+const REPO_URL = "https://github.com/lucas4ai/tech-digest";
+const SITE_URL = "https://lucas4ai.github.io/tech-digest/";
 const feedUrl = `${import.meta.env.BASE_URL}feed.xml`;
 
 interface SiteStats {
