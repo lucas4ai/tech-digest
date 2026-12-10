@@ -40,7 +40,7 @@ def _arxiv_user_agent() -> str:
     """arXiv API 规范建议携带可识别的 User-Agent 与联系方式，降低被限流概率。"""
     return (
         os.getenv("ARXIV_USER_AGENT")
-        or "tech-digest/1.0 (+https://github.com/yjmm10/tech-digest; mailto:lucas4ai@outlook.com)"
+        or "tech-digest/1.0 (+https://github.com/lucas4ai/tech-digest; mailto:lucas4ai@outlook.com)"
     )
 
 
