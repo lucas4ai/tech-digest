@@ -71,7 +71,7 @@ interface WipItem {
 /** 内置快照：与个人主页 profile.json 同步，拉取失败时兜底，保证首绘无跳动 */
 const SNAPSHOT: NormalizedProfile = {
   name: "Lucas",
-  handle: "yjmm10",
+  handle: "lucas4ai",
   role: "独立开发者",
   avatar: "https://lucas4ai.github.io/assets/avatar.webp",
   avatarAlt: "https://lucas4ai.github.io/assets/avatar-alt.webp",
