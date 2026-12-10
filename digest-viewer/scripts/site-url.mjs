@@ -11,8 +11,8 @@ export function resolveSiteUrl() {
   }
 
   if (base === "/tech-digest/" || base === "/tech-digest") {
-    return "https://yjmm10.github.io/tech-digest/";
+    return "https://lucas4ai.github.io/tech-digest/";
   }
 
-  return "https://yjmm10.github.io/tech-digest/";
+  return "https://lucas4ai.github.io/tech-digest/";
 }
