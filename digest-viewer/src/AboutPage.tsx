@@ -2,15 +2,15 @@ import { Fragment, useEffect, useMemo, useState, type ReactNode } from "react";
 import "./AboutPage.css";
 
 /**
- * 关于页：作者名片数据同步自个人主页 yjmm10.github.io（profile.json / projects.json）。
+ * 关于页：作者名片数据同步自个人主页 lucas4ai.github.io（profile.json / projects.json）。
  * 调用方式对齐 fj-starmap 关于页：内置快照同步首绘（无跳动），挂载后拉取最新数据
- * 渲染，拉取失败时兜底使用内置快照。本站部署于 yjmm10.github.io，直连即同源；
+ * 渲染，拉取失败时兜底使用内置快照。本站部署于 lucas4ai.github.io，直连即同源；
  * GitHub Pages 静态资源带 CORS 头，本地开发亦可跨源拉取。
  */
 
-const PROFILE_URL = "https://yjmm10.github.io/profile.json";
-const PROJECTS_URL = "https://yjmm10.github.io/projects.json";
-const REPO_URL = "https://github.com/yjmm10/tech-digest";
+const PROFILE_URL = "https://lucas4ai.github.io/profile.json";
+const PROJECTS_URL = "https://lucas4ai.github.io/projects.json";
+const REPO_URL = "https://github.com/lucas4ai/tech-digest";
 
 type Bilingual = string | { en?: string; zh?: string } | null | undefined;
 
@@ -73,9 +73,9 @@ const SNAPSHOT: NormalizedProfile = {
   name: "Lucas",
   handle: "yjmm10",
   role: "独立开发者",
-  avatar: "https://yjmm10.github.io/assets/avatar.webp",
-  avatarAlt: "https://yjmm10.github.io/assets/avatar-alt.webp",
-  website: "https://yjmm10.github.io/",
+  avatar: "https://lucas4ai.github.io/assets/avatar.webp",
+  avatarAlt: "https://lucas4ai.github.io/assets/avatar-alt.webp",
+  website: "https://lucas4ai.github.io/",
   slogan: "技术是思考的延伸，而不是目的本身",
   skills: [
     {
@@ -87,10 +87,10 @@ const SNAPSHOT: NormalizedProfile = {
   ],
   thoughts: ["小而完整，好过大而全。", "被真正用到，才算做完。", "反复打磨，是一种认真。"],
   links: {
-    github: "https://github.com/yjmm10",
+    github: "https://github.com/lucas4ai",
     email: "lucas4ai@outlook.com",
-    wechatQr: "https://yjmm10.github.io/assets/wechat-qr.png",
-    rewardQr: "https://yjmm10.github.io/assets/reward-qr.png",
+    wechatQr: "https://lucas4ai.github.io/assets/wechat-qr.png",
+    rewardQr: "https://lucas4ai.github.io/assets/reward-qr.png",
     extras: [],
   },
   updated: "2026-11-20",
@@ -602,7 +602,7 @@ export default function AboutPage() {
           </li>
           <li>
             内容如涉侵权或不实，请通过
-            <a href="https://yjmm10.github.io/" target="_blank" rel="noopener">
+            <a href="https://lucas4ai.github.io/" target="_blank" rel="noopener">
               个人主页
             </a>
             中的微信与我们联系，核实后将及时处理。
