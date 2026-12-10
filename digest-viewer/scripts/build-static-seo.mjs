@@ -626,7 +626,7 @@ function buildAboutPage({ stats }) {
 <h2>产出与规模</h2>
 <p>截至 ${isoDate(stats.generatedAt)}，已归档 <strong>${stats.runs}</strong> 期周报、<strong>${stats.entries}</strong> 条情报条目，覆盖 ${stats.sources} 类公开信息源；每周五 UTC 12:00 自动更新。</p>
 <h2>维护者</h2>
-<p>个人维护的非商业开源项目（GitHub：<a href="${REPO_URL}">yjmm10/tech-digest</a>）。条目均来自公开信息源，AI 摘要与评分由大模型生成、仅供参考。</p>
+<p>个人维护的非商业开源项目（GitHub：<a href="${REPO_URL}">lucas4ai/tech-digest</a>）。条目均来自公开信息源，AI 摘要与评分由大模型生成、仅供参考。</p>
 <h2>入口</h2>
 <ul>
   <li><a href="${SITE}">首页与数据站</a></li>
