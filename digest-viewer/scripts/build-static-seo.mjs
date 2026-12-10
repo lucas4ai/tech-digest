@@ -22,8 +22,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const VIEWER_DATA = path.resolve(__dirname, "../public/viewer-data.json");
 const DIST = path.resolve(__dirname, "../dist");
 
-const SITE = resolveSiteUrl(); // https://yjmm10.github.io/tech-digest/
-const REPO_URL = "https://github.com/yjmm10/tech-digest";
+const SITE = resolveSiteUrl(); // https://lucas4ai.github.io/tech-digest/
+const REPO_URL = "https://github.com/lucas4ai/tech-digest";
 const SITE_NAME = "tech-digest";
 const SITE_TITLE = "技术周报归档";
 
