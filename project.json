@@ -1,0 +1,47 @@
+{
+  "$schema": "https://lucas4ai.github.io/project.schema.json",
+  "id": "tech-digest",
+  "name": {
+    "en": "tech-digest",
+    "zh": "tech-digest"
+  },
+  "tagline": {
+    "en": "Multi-source tech intel scraping + AI summaries: weekly reports on GitHub Pages with RSS",
+    "zh": "多源技术情报抓取 + AI 汇总，GitHub Pages 周报站与 RSS"
+  },
+  "description": {
+    "en": "Automatically aggregates tech intel from **Hacker News, arXiv, QbitAI** and other sources, distills it into weekly reports with AI, and publishes them as a static site with **RSS support**. It works in tandem with the Glean auto-distribution system, which delivers these weekly reports.",
+    "zh": "自动聚合 **Hacker News、arXiv、量子位** 等多源技术情报，由 AI 汇总为周报并以静态站形式发布，支持 **RSS 订阅**；与 Glean 自动分发系统协同，站内周报即发布于此。"
+  },
+  "status": "released",
+  "category": {
+    "en": "Website",
+    "zh": "网站"
+  },
+  "tags": [
+    {
+      "en": "Python",
+      "zh": "Python"
+    },
+    {
+      "en": "GitHub Pages",
+      "zh": "GitHub Pages"
+    },
+    {
+      "en": "RSS",
+      "zh": "RSS"
+    },
+    {
+      "en": "AI summaries",
+      "zh": "AI 汇总"
+    }
+  ],
+  "links": {
+    "site": "https://lucas4ai.github.io/tech-digest/",
+    "github": "https://github.com/lucas4ai/tech-digest",
+    "rss": "https://lucas4ai.github.io/tech-digest/feed.xml"
+  },
+  "launched": "2026-04",
+  "logo": "https://lucas4ai.github.io/tech-digest/favicon.svg",
+  "image": "https://lucas4ai.github.io/tech-digest/assets/cover.png"
+}
